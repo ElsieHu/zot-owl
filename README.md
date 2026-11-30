@@ -1,5 +1,7 @@
 # zot-owl
 
+[![Zotero 中文社区 · 已收录](https://zotero-chinese.com/badges/listed.svg)](https://zotero-chinese.com/plugins/)
+
 **解决看论文的一些麻烦**
 
 读论文对我来说痛苦和麻烦的地方有好几个，英文看起来慢，翻译了要找原文又麻烦；从头到尾按顺序看时间太久，跳着看找不到重点；有些地方看不懂，查询提问得跳出软件；看完了其实也没真看懂，写的笔记和没写一样……
